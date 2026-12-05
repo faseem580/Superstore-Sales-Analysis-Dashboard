@@ -1,0 +1,2 @@
+Microsoft Power BI Desktop for Windows (build/save PBIX)
+Python 3.10+ standard library optional for data regeneration
